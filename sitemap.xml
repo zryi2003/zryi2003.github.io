@@ -2,6 +2,38 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://zryi2003.github.io/authors/</loc>
+    <lastmod>2026-08-14T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>https://zryi2003.github.io/publication/blue_noise_as_a_lattice_gibbs_ensemble/</loc>
+    <lastmod>2026-08-14T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>https://zryi2003.github.io/publication-type/manuscript/</loc>
+    <lastmod>2026-08-14T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>https://zryi2003.github.io/tag/preprint/</loc>
+    <lastmod>2026-08-14T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>https://zryi2003.github.io/publication_types/</loc>
+    <lastmod>2026-08-14T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>https://zryi2003.github.io/publication/</loc>
+    <lastmod>2026-08-14T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>https://zryi2003.github.io/tags/</loc>
+    <lastmod>2026-08-14T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>https://zryi2003.github.io/authors/admin/</loc>
+    <lastmod>2026-08-14T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
     <loc>https://zryi2003.github.io/misc/</loc>
     <lastmod>2025-10-30T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
@@ -10,19 +42,7 @@
     <lastmod>2022-10-24T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
-    <loc>https://zryi2003.github.io/authors/</loc>
-    <changefreq>weekly</changefreq>
-  </url><url>
     <loc>https://zryi2003.github.io/categories/</loc>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>https://zryi2003.github.io/publication_types/</loc>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>https://zryi2003.github.io/tags/</loc>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>https://zryi2003.github.io/authors/admin/</loc>
     <changefreq>weekly</changefreq>
   </url>
 </urlset>
