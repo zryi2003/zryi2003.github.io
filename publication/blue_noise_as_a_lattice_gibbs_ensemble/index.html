@@ -279,7 +279,13 @@
 
   
 
-<meta name="description" content="TODO: One or two sentence summary of the preprint." />
+<meta name="description" content="Blue-noise sampling is widely used in computer graphics, but existing methods separate statistical modeling from scalable generation. Optimization and transport methods produce high-quality point sets by coupling all samples together. Procedural and tile-based samplers are local, but define their output only implicitly.
+
+We formulate blue-noise generation as sampling from a Gibbs distribution over binary lattice occupancies with pairwise repulsive interactions. Density, repulsion strength, interaction scale, and kernel hardness are parameters of this distribution. Because the energy sums over pairs, distant interactions can be dropped with a bounded change to the distribution, leaving a Markov random field of bounded degree.
+
+To sample it, we trace the Markov chain backward from the state we want, following Coupling Towards The Past, and cut the trace at a fixed depth. This bounds the cost, and it bounds the region each sample depends on. A tile generated on its own, with a sufficient halo, is then bit-identical to the same region generated on any larger domain, in any order and with no communication between tiles. Memory is set by the tile size, not by the output size, and accuracy is traded against cost through parameters with a proven error bound rather than by switching algorithms.
+
+We validate the model, the sampler, and these guarantees separately. The ensemble reproduces standard blue-noise spectra and moves continuously between them as its parameters vary. The sampler matches its predicted work and memory. Tiled output is verified bit-identical to full-domain generation. We demonstrate adaptive stippling at 14K, where existing methods need memory proportional to the output, along with multi-class extensions." />
 
 
 
@@ -328,7 +334,13 @@
 <meta property="og:site_name" content="Zhuoran Yi" />
 <meta property="og:url" content="https://zryi2003.github.io/publication/blue_noise_as_a_lattice_gibbs_ensemble/" />
 <meta property="og:title" content="Blue Noise as a Lattice Gibbs Ensemble | Zhuoran Yi" />
-<meta property="og:description" content="TODO: One or two sentence summary of the preprint." /><meta property="og:image" content="https://zryi2003.github.io/media/icon_hufc6278bba38c0eb54435aefd25e6e789_949725_512x512_fill_lanczos_center_3.png" /><meta property="og:locale" content="en-us" />
+<meta property="og:description" content="Blue-noise sampling is widely used in computer graphics, but existing methods separate statistical modeling from scalable generation. Optimization and transport methods produce high-quality point sets by coupling all samples together. Procedural and tile-based samplers are local, but define their output only implicitly.
+
+We formulate blue-noise generation as sampling from a Gibbs distribution over binary lattice occupancies with pairwise repulsive interactions. Density, repulsion strength, interaction scale, and kernel hardness are parameters of this distribution. Because the energy sums over pairs, distant interactions can be dropped with a bounded change to the distribution, leaving a Markov random field of bounded degree.
+
+To sample it, we trace the Markov chain backward from the state we want, following Coupling Towards The Past, and cut the trace at a fixed depth. This bounds the cost, and it bounds the region each sample depends on. A tile generated on its own, with a sufficient halo, is then bit-identical to the same region generated on any larger domain, in any order and with no communication between tiles. Memory is set by the tile size, not by the output size, and accuracy is traded against cost through parameters with a proven error bound rather than by switching algorithms.
+
+We validate the model, the sampler, and these guarantees separately. The ensemble reproduces standard blue-noise spectra and moves continuously between them as its parameters vary. The sampler matches its predicted work and memory. Tiled output is verified bit-identical to full-domain generation. We demonstrate adaptive stippling at 14K, where existing methods need memory proportional to the output, along with multi-class extensions." /><meta property="og:image" content="https://zryi2003.github.io/media/icon_hufc6278bba38c0eb54435aefd25e6e789_949725_512x512_fill_lanczos_center_3.png" /><meta property="og:locale" content="en-us" />
 
   
     <meta
@@ -381,7 +393,7 @@
       "url": "https://zryi2003.github.io/media/icon_hufc6278bba38c0eb54435aefd25e6e789_949725_192x192_fill_lanczos_center_3.png"
     }
   },
-  "description": "TODO: One or two sentence summary of the preprint."
+  "description": "Blue-noise sampling is widely used in computer graphics, but existing methods separate statistical modeling from scalable generation. Optimization and transport methods produce high-quality point sets by coupling all samples together. Procedural and tile-based samplers are local, but define their output only implicitly.\n\nWe formulate blue-noise generation as sampling from a Gibbs distribution over binary lattice occupancies with pairwise repulsive interactions. Density, repulsion strength, interaction scale, and kernel hardness are parameters of this distribution. Because the energy sums over pairs, distant interactions can be dropped with a bounded change to the distribution, leaving a Markov random field of bounded degree.\n\nTo sample it, we trace the Markov chain backward from the state we want, following Coupling Towards The Past, and cut the trace at a fixed depth. This bounds the cost, and it bounds the region each sample depends on. A tile generated on its own, with a sufficient halo, is then bit-identical to the same region generated on any larger domain, in any order and with no communication between tiles. Memory is set by the tile size, not by the output size, and accuracy is traded against cost through parameters with a proven error bound rather than by switching algorithms.\n\nWe validate the model, the sampler, and these guarantees separately. The ensemble reproduces standard blue-noise spectra and moves continuously between them as its parameters vary. The sampler matches its predicted work and memory. Tiled output is verified bit-identical to full-domain generation. We demonstrate adaptive stippling at 14K, where existing methods need memory proportional to the output, along with multi-class extensions."
 }
 </script>
 
@@ -849,116 +861,6 @@
 
 
 
-<div class="share-box">
-  <ul class="share">
-    
-      
-      
-      
-        
-      
-      
-      
-      
-      
-      
-      
-      <li>
-        <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fzryi2003.github.io%2Fpublication%2Fblue_noise_as_a_lattice_gibbs_ensemble%2F&amp;text=Blue&#43;Noise&#43;as&#43;a&#43;Lattice&#43;Gibbs&#43;Ensemble" target="_blank" rel="noopener" class="share-btn-twitter" aria-label="twitter">
-          <i class="fab fa-twitter"></i>
-        </a>
-      </li>
-    
-      
-      
-      
-        
-      
-      
-      
-      
-      
-      
-      
-      <li>
-        <a href="https://www.facebook.com/sharer.php?u=https%3A%2F%2Fzryi2003.github.io%2Fpublication%2Fblue_noise_as_a_lattice_gibbs_ensemble%2F&amp;t=Blue&#43;Noise&#43;as&#43;a&#43;Lattice&#43;Gibbs&#43;Ensemble" target="_blank" rel="noopener" class="share-btn-facebook" aria-label="facebook">
-          <i class="fab fa-facebook"></i>
-        </a>
-      </li>
-    
-      
-      
-      
-        
-      
-      
-      
-      
-      
-      
-      
-        
-      
-      <li>
-        <a href="mailto:?subject=Blue%20Noise%20as%20a%20Lattice%20Gibbs%20Ensemble&amp;body=https%3A%2F%2Fzryi2003.github.io%2Fpublication%2Fblue_noise_as_a_lattice_gibbs_ensemble%2F" target="_blank" rel="noopener" class="share-btn-email" aria-label="envelope">
-          <i class="fas fa-envelope"></i>
-        </a>
-      </li>
-    
-      
-      
-      
-        
-      
-      
-      
-      
-      
-      
-      
-      <li>
-        <a href="https://www.linkedin.com/shareArticle?url=https%3A%2F%2Fzryi2003.github.io%2Fpublication%2Fblue_noise_as_a_lattice_gibbs_ensemble%2F&amp;title=Blue&#43;Noise&#43;as&#43;a&#43;Lattice&#43;Gibbs&#43;Ensemble" target="_blank" rel="noopener" class="share-btn-linkedin" aria-label="linkedin-in">
-          <i class="fab fa-linkedin-in"></i>
-        </a>
-      </li>
-    
-      
-      
-      
-        
-      
-      
-      
-      
-      
-      
-      
-      <li>
-        <a href="whatsapp://send?text=Blue&#43;Noise&#43;as&#43;a&#43;Lattice&#43;Gibbs&#43;Ensemble%20https%3A%2F%2Fzryi2003.github.io%2Fpublication%2Fblue_noise_as_a_lattice_gibbs_ensemble%2F" target="_blank" rel="noopener" class="share-btn-whatsapp" aria-label="whatsapp">
-          <i class="fab fa-whatsapp"></i>
-        </a>
-      </li>
-    
-      
-      
-      
-        
-      
-      
-      
-      
-      
-      
-      
-      <li>
-        <a href="https://service.weibo.com/share/share.php?url=https%3A%2F%2Fzryi2003.github.io%2Fpublication%2Fblue_noise_as_a_lattice_gibbs_ensemble%2F&amp;title=Blue&#43;Noise&#43;as&#43;a&#43;Lattice&#43;Gibbs&#43;Ensemble" target="_blank" rel="noopener" class="share-btn-weibo" aria-label="weibo">
-          <i class="fab fa-weibo"></i>
-        </a>
-      </li>
-    
-  </ul>
-</div>
-
 
 
 
@@ -991,7 +893,7 @@
     <div class="media-body">
       <h5 class="card-title"><a href="https://zryi2003.github.io/">Zhuoran Yi</a></h5>
       <h6 class="card-subtitle">MSc Student in Computer Science</h6>
-      <p class="card-text">My research interests include distributed robotics, mobile computing and programmable matter.</p>
+      <p class="card-text">My research interests lies in several areas of computer graphics, rendering and light transport simulation.</p>
       <ul class="network-icon" aria-hidden="true">
   
     
